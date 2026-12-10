@@ -17,8 +17,8 @@ Same choice on both sides is a tie.
 Requires Python 3.8+.
 
 ```bash
-git clone https://github.com/Hammad-Ahmed-hk/Snake_Water_Gun_Game..git
-cd Snake_Water_Gun_Game.
+git clone https://github.com/Hammad-Ahmed-hk/Snake_Water_Gun_Game.git
+cd Snake_Water_Gun_Game
 python snake_water_Gun_Game.py
 ```
 
